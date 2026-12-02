@@ -2918,3 +2918,16 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "vaneform/vaneform-mcp"
+desc = "Vaneform 的网站流量与关键词研究 MCP、命令行和 skill：查预估月访问量、来源构成、热门国家、多域名对比及关键词数据"
+desc_en = "Website traffic and keyword-research MCP server, CLI and skill for Vaneform: look up third-party estimated monthly visits, traffic sources, top countries, domain comparisons and US keyword briefs."
+group = "mcp"
+engines = ["google"]
+format = "mcp"
+lang = "multi"
+agents = ["claude-code", "codex", "cursor", "gemini-cli"]
+note = "需免费 Vaneform API Key（每月 100 免费额度）"
+note_en = "Needs a free Vaneform API key (100 free credits/month)."
+checked = 2026-12-02
