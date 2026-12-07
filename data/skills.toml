@@ -2918,3 +2918,14 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "Alexanderhe1212/open-backlink-kit"
+desc = "零依赖多品牌白帽外链 CLI 与 Skill：筛选高 DR 免费渠道、锚文本风控、同步 PR 状态、验证已发布外链存活并导出 Markdown 进度表"
+desc_en = "Zero-dependency multi-brand white-hat backlink CLI and Agent Skill: filters high-DR free directories and GitHub lists, audits anchor-text risks, syncs PR merges, verifies live backlinks, and exports Markdown progress reports."
+group = "offsite"
+engines = ["general"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor"]
+checked = 2026-12-07
