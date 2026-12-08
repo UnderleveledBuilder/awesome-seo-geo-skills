@@ -1,5 +1,5 @@
 {
- "name": "awesome-seo-geo-skills",
+ "name": "seo-geo-skills",
  "url": "https://github.com/UnderleveledBuilder/awesome-seo-geo-skills",
  "updated": "2026-12-07",
  "format_version": 1,
@@ -2425,6 +2425,31 @@
    "skills": 1,
    "install": "npx skills add johnisanerd/claude-skill-google-ai-overview-monitoring",
    "checked": "2026-11-23"
+  },
+  {
+   "repo": "little7-qaq/geofix-llmstxt-toolkit",
+   "url": "https://github.com/little7-qaq/geofix-llmstxt-toolkit",
+   "name": "geofix-llmstxt-toolkit",
+   "group": "geo",
+   "engines": [
+    "chatgpt",
+    "perplexity",
+    "claude"
+   ],
+   "format": "skill",
+   "lang": "en",
+   "agents": [],
+   "featured": false,
+   "desc": "零依赖 GEO 命令行和 skill：检查 robots.txt 的 AI 爬虫准入、校验 /llms.txt 格式与 Schema.org 实体标注",
+   "desc_en": "Zero-dependency GEO CLI and skill: verifies robots.txt access for OAI-SearchBot, PerplexityBot and Claude-SearchBot, validates /llms.txt formatting and checks Schema.org entity markup.",
+   "note": "",
+   "note_en": "",
+   "stars": 0,
+   "pushed_at": "2026-12-08",
+   "license": "MIT",
+   "skills": 1,
+   "install": "npx skills add little7-qaq/geofix-llmstxt-toolkit",
+   "checked": "2026-12-08"
   },
   {
    "repo": "yaojingang/yao-geo-skills",
@@ -6635,6 +6660,32 @@
    "checked": "2026-11-23"
   },
   {
+   "repo": "little7-qaq/app-store-reviews-pain-analyzer",
+   "url": "https://github.com/little7-qaq/app-store-reviews-pain-analyzer",
+   "name": "app-store-reviews-pain-analyzer",
+   "group": "mcp",
+   "engines": [
+    "app-stores"
+   ],
+   "format": "mcp",
+   "lang": "en",
+   "agents": [
+    "claude-code",
+    "cursor"
+   ],
+   "featured": false,
+   "desc": "苹果 App Store 评论分析 MCP：拉取 150+ 国家/地区评论，按 7 类痛点分类并识别差评激增的版本号",
+   "desc_en": "Apple iOS App Store review scraper and pain-point analyzer MCP: fetches reviews across 150+ country storefronts by app name or URL, classifies complaints into 7 buckets and flags version regressions.",
+   "note": "",
+   "note_en": "",
+   "stars": 0,
+   "pushed_at": "2026-12-08",
+   "license": "MIT",
+   "skills": 0,
+   "install": null,
+   "checked": "2026-12-08"
+  },
+  {
    "repo": "zColdWater/citeready-cli",
    "url": "https://github.com/zColdWater/citeready-cli",
    "name": "citeready-cli",
@@ -6684,6 +6735,32 @@
    "skills": 0,
    "install": "git clone https://github.com/mitdralla/mydentify-ai-crawler-access-checker.git && cd mydentify-ai-crawler-access-checker && node src/cli.js https://example.com/product",
    "checked": "2026-11-23"
+  },
+  {
+   "repo": "little7-qaq/shopify-store-intelligence-scraper",
+   "url": "https://github.com/little7-qaq/shopify-store-intelligence-scraper",
+   "name": "shopify-store-intelligence-scraper",
+   "group": "mcp",
+   "engines": [
+    "general"
+   ],
+   "format": "mcp",
+   "lang": "en",
+   "agents": [
+    "claude-code",
+    "cursor"
+   ],
+   "featured": false,
+   "desc": "Shopify 独立站竞品采集 MCP：导出全店商品 SKU 价格、划线折扣、近 90 天上新、后台标签和已装营销插件",
+   "desc_en": "Shopify store catalog and pricing scraper MCP: extracts full product catalogs, SKU variant prices, compare-at discounts, 90-day new launches, tags and installed marketing apps.",
+   "note": "",
+   "note_en": "",
+   "stars": 0,
+   "pushed_at": "2026-12-08",
+   "license": "MIT",
+   "skills": 0,
+   "install": null,
+   "checked": "2026-12-08"
   },
   {
    "repo": "Albert-Weasker/niubigeo",
