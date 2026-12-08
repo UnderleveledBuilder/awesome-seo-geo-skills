@@ -2213,6 +2213,48 @@
       "stars": 23,
       "status": "ok"
     },
+    "little7-qaq/app-store-reviews-pain-analyzer": {
+      "archived": false,
+      "default_branch": "main",
+      "description": "Fast zero-proxy Apple App Store Reviews Scraper & deterministic pain-point / version-regression analyzer for Apify Store & MCP",
+      "first_seen": "2026-12-08",
+      "forks": 0,
+      "full_name": "little7-qaq/app-store-reviews-pain-analyzer",
+      "license": "MIT",
+      "pushed_at": "2026-12-08",
+      "skill_count": 0,
+      "skill_count_truncated": false,
+      "stars": 0,
+      "status": "ok"
+    },
+    "little7-qaq/geofix-llmstxt-toolkit": {
+      "archived": false,
+      "default_branch": "main",
+      "description": "Zero-dependency validator & generator for 2026 GEO (/llms.txt, AI Search robots.txt & Schema.org) readiness.",
+      "first_seen": "2026-12-08",
+      "forks": 0,
+      "full_name": "little7-qaq/geofix-llmstxt-toolkit",
+      "license": "MIT",
+      "pushed_at": "2026-12-08",
+      "skill_count": 1,
+      "skill_count_truncated": false,
+      "stars": 0,
+      "status": "ok"
+    },
+    "little7-qaq/shopify-store-intelligence-scraper": {
+      "archived": false,
+      "default_branch": "main",
+      "description": "Fast Shopify Store Intelligence, Product Catalog, Pricing Strategy, 90-Day New Launches, Installed Apps & Public Contact Email Scraper for Apify Store & MCP",
+      "first_seen": "2026-12-08",
+      "forks": 0,
+      "full_name": "little7-qaq/shopify-store-intelligence-scraper",
+      "license": "MIT",
+      "pushed_at": "2026-12-08",
+      "skill_count": 0,
+      "skill_count_truncated": false,
+      "stars": 0,
+      "status": "ok"
+    },
     "local-falcon/mcp": {
       "archived": false,
       "default_branch": "main",
