@@ -2918,3 +2918,13 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "qiaoxutaoa-sketch/donecove-ai-search-geo-toolkit"
+desc = "零依赖 Node.js GEO 审计 CLI：按 RFC 9309 三层查 10 类 AI 爬虫、llms.txt 与 JSON-LD，支持 CI 门禁"
+desc_en = "Zero-dependency Node.js 18+ CLI for AI Search (GEO) technical audits: RFC 9309 3-tier robots.txt checks across 10 AI crawlers, /llms.txt validation, JSON-LD inspection, --generate-robots, and --fail-under CI gating."
+group = "mcp"
+engines = ["chatgpt", "perplexity", "claude", "gemini", "ai-overviews"]
+format = "mcp"
+lang = "en"
+checked = 2026-12-11
