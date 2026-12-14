@@ -1354,7 +1354,7 @@ note_en = "Needs a RankControl account."
 checked = 2026-11-16
 
 [[skills]]
-repo = "jayanti-prajapati/research-first-writer"
+repo = "jayy-prajapat/research-first-writer"
 desc = "先研究再写的文章 skill：看真实排名页缺什么、每个数字记出处，不编“我们测过”，写给 Google 排名和 AI 引用"
 desc_en = "Writes research-first articles that rank in Google and get cited by ChatGPT, Perplexity and AI Overviews: real SERP research, a facts ledger, rule checks and no fake first-hand claims."
 group = "content"
@@ -1474,7 +1474,7 @@ lang = "en"
 checked = 2026-10-19
 
 [[skills]]
-repo = "Hainrixz/claude-seo-ai"
+repo = "soyenriquerocha/claude-seo-ai"
 desc = "SEO 和 AI 可见度分开打两个分：审计任意网站的传统搜索表现和 GEO/AEO，你同意后自动做安全的修复"
 desc_en = "Audits any site on two separate scores — classic search SEO and AI visibility (GEO/AEO) — and can apply the safe fixes for you if you opt in."
 group = "technical"
