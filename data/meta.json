@@ -2241,6 +2241,20 @@
       "stars": 3,
       "status": "ok"
     },
+    "ludditenoti-maker/nameio-plugin": {
+      "archived": false,
+      "default_branch": "main",
+      "description": "AI visibility (GEO/AEO) & SEO plugin + hosted OAuth 2.1 MCP server (78+ tools, 15 skills) for Claude Code, ChatGPT, Codex & Cursor",
+      "first_seen": "2026-12-14",
+      "forks": 0,
+      "full_name": "ludditenoti-maker/nameio-plugin",
+      "license": "MIT",
+      "pushed_at": "2026-12-06",
+      "skill_count": 15,
+      "skill_count_truncated": false,
+      "stars": 0,
+      "status": "ok"
+    },
     "mangollc/claude-seo-skill": {
       "archived": false,
       "default_branch": "main",

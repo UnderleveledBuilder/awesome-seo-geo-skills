@@ -2918,3 +2918,14 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "ludditenoti-maker/nameio-plugin"
+desc = "15 个 SEO/GEO skill + OAuth MCP（78 工具）：查 AI 搜索引用、接 GSC/GA4、生成页面修复草稿"
+desc_en = "15 MIT SEO and GEO skills paired with a hosted OAuth 2.1 MCP server (78 tools) for ChatGPT, Gemini, Google AI Overviews and Perplexity visibility checks, GSC, GA4, keyword research, site readiness audits, and reviewable page-fix drafts."
+group = "geo"
+engines = ["chatgpt", "gemini", "ai-overviews", "perplexity", "google"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor", "gemini-cli"]
+checked = 2026-12-14
