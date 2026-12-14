@@ -2918,3 +2918,14 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "jeremy665/AI-SEO-Agent"
+desc = "12 个 MIT 开源 SEO/GEO skill：技术审计、AI 概览可见度、核心更新诊断、内容撰写与 GitHub PR/CMS 发布（可独立运行）"
+desc_en = "12 MIT-licensed SEO and AI Overview visibility skills for Claude Code, Cursor, and Codex: site audits, GEO checks, GSC quick wins, keyword research, content writing/review, and GitHub PR or MCP CMS publishing (works 100% standalone)."
+group = "pipeline"
+engines = ["google", "ai-overviews", "chatgpt", "perplexity"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor"]
+checked = 2026-12-06
