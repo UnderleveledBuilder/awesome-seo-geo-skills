@@ -2918,3 +2918,18 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "borys-ctrl/opazu-check"
+name = "opazu"
+desc = "Opazu 的 GEO skill 和 Claude Code 插件：不带品牌名去问 ChatGPT、Gemini、Perplexity、Claude、Grok 买家会问的问题，统计你被提到几次、谁被提到、AI 读了哪些网站；免费检查 AI 爬虫能否读取网站"
+desc_en = "Opazu skill and Claude Code plugin: asks ChatGPT, Gemini, Perplexity, Claude and Grok what buyers ask, without your name, and reports how often you are named, who is named instead and which sites AIs read. Free AI-crawler readiness check."
+group = "geo"
+engines = ["chatgpt", "gemini", "perplexity", "claude"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "gemini-cli"]
+install = "/plugin install opazu --marketplace borys-ctrl/opazu-check"
+note = "作者自荐（我是 Opazu 的开发者）。付费检查约 $2 一次，首次免费"
+note_en = "Self-submitted by Opazu's maker. Paid checks cost about $2 each; the first is free."
+checked = 2026-12-11
