@@ -2918,3 +2918,27 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "sprites-ai/seo-mcp-server"
+desc = "Sprites 托管的 SEO MCP：关键词研究、读取 Search Console，文章以草稿写入你的 CMS，先经你批准"
+desc_en = "Hosted SEO MCP server from Sprites: keyword research, Search Console, and posts drafted in your CMS and approved by you first."
+group = "mcp"
+engines = ["google"]
+format = "mcp"
+lang = "en"
+note = "付费服务：7 天试用 $1，之后 $29/月起"
+note_en = "Paid service: 7-day trial for $1, then from $29/month."
+checked = 2026-12-04
+
+[[skills]]
+repo = "sprites-ai/ai-visibility-mcp-server"
+desc = "Sprites 托管的 AEO/GEO MCP：追踪 ChatGPT、Perplexity、Gemini、AI 概览的引用，再发布答案页"
+desc_en = "Hosted AEO and GEO MCP server from Sprites: track citations in ChatGPT, Perplexity, Gemini and AI Overviews, then publish answer pages."
+group = "mcp"
+engines = ["chatgpt", "perplexity", "gemini", "ai-overviews"]
+format = "mcp"
+lang = "en"
+note = "付费服务：7 天试用 $1，之后 $29/月起"
+note_en = "Paid service: 7-day trial for $1, then from $29/month."
+checked = 2026-12-04
