@@ -2918,3 +2918,14 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "Minineo-AI/minineo-skills"
+desc = "8 个 SEO/GEO skill：查 AI 爬虫访问、单页 GEO 审计、写 llms.txt 和结构化数据、AI 可见度提示词审计、内容更新计划"
+desc_en = "Eight SEO and GEO agent skills: check whether AI crawlers can reach a site, audit a page for GEO, build llms.txt and schema markup, audit AI visibility prompts and plan content refreshes. Six need no account; two read data from a Minineo account."
+group = "geo"
+engines = ["google", "ai-overviews", "chatgpt", "claude", "gemini", "perplexity"]
+format = "skill"
+lang = "en"
+agents = ["claude-code"]
+checked = 2026-12-17
