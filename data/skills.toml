@@ -2144,7 +2144,7 @@ agents = ["cursor"]
 checked = 2026-11-16
 
 [[skills]]
-repo = "adityaarsharma/sitewalk"
+repo = "adityaarsharma/technical-seo-audit-and-site-monitoring-mcp"
 desc = "Sitewalk 的开源技术 SEO 审计 MCP：像搜索引擎爬虫一样爬站，给按影响排序的问题和修法、健康分，出 PDF 和 CSV"
 desc_en = "Sitewalk's open-source technical SEO audit MCP server: crawls your site like a search bot and returns problems ranked by impact with fixes, a health score, and PDF and CSV reports."
 group = "mcp"
