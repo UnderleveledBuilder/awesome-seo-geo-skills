@@ -2918,3 +2918,15 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "xuj43761-coder/xflow-geo-mcp"
+desc = "零依赖白帽 GEO 审计 MCP：查 robots.txt 六大 AI 爬虫、/llms.txt 与 JSON-LD，出修复清单"
+desc_en = "Zero-dependency white-hat GEO and technical SEO audit MCP server: checks robots.txt for 6 AI crawlers, /llms.txt, JSON-LD schema and citability, and generates prioritized remediation checklists and llms.txt templates."
+group = "geo"
+engines = ["chatgpt", "perplexity", "claude", "deepseek"]
+format = "mcp"
+lang = "en"
+agents = ["claude-code", "cursor", "openclaw"]
+install = "uvx --from git+https://github.com/xuj43761-coder/xflow-geo-mcp xflow-geo-mcp"
+checked = 2026-12-10
