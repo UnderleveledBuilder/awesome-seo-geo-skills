@@ -859,6 +859,20 @@ note = "README 有英文版，SKILL.md 和指南是巴西葡萄牙语"
 note_en = "The README has an English version; SKILL.md and the guides are in Brazilian Portuguese."
 checked = 2026-11-16
 
+[[skills]]
+repo = "A7s-AI/a7s"
+name = "A7s.ai (A7s Analytics)"
+desc = "A7s.ai 4 个 MIT skill：离线查 AI 爬虫、robots.txt 与 llms.txt，做 4 象限 SEO 归因与埋点审计，可配 MCP"
+desc_en = "4 MIT skills from A7s.ai (A7s Analytics): offline AI crawler & GEO audit (10 AI bots, robots.txt, llms.txt, JSON-LD), 4-quadrant SEO/edge/revenue triage, telemetry/PII code audit, and analytics migration inventory; optional 41-tool remote MCP."
+group = "geo"
+engines = ["google", "ai-overviews", "chatgpt", "claude", "perplexity", "gemini"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor", "gemini-cli", "opencode"]
+note = "4 个 MIT skill 均支持零依赖离线运行免账号；实时 25+ AI 爬虫、GSC 与 Stripe/Creem/Waffo/Dodo 收入归因可选连 A7s.ai 远程 MCP（免费版含 5 站 / 10 万 PV）"
+note_en = "All 4 MIT skills run offline with zero dependencies and no account; live 25+ AI crawler, GSC, and Stripe/Creem/Waffo/Dodo revenue attribution optionally connect to the A7s.ai remote MCP server (free tier: 5 sites / 100K human PV)."
+checked = 2026-12-12
+
 # ───────── 中文 AI 搜索 ─────────
 
 [[skills]]
