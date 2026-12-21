@@ -2918,3 +2918,14 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "aliashes123/ghost-urls"
+desc = "读服务器日志或分析导出，找出 ChatGPT、Perplexity、Gemini、Claude 带来的 404 编造网址，匹配真实页面，生成重定向文件"
+desc_en = "Reads server logs or analytics exports, finds the 404 URLs that ChatGPT, Perplexity, Gemini and Claude sent visitors to, matches each to the real page it meant, and writes a ready redirect file (Netlify, Vercel, Next.js, nginx, Apache and more)."
+group = "geo"
+engines = ["chatgpt", "perplexity", "gemini", "claude"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex"]
+checked = 2026-12-18
