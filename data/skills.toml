@@ -2918,3 +2918,15 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo      = "meestierolff/rankbyai-skills"
+desc      = "本地商家 AI 可见度的 4 个免费 skill：按行业和城市统计引用来源次数、网站检查、买家提问、页面草稿，无需账号和密钥"
+desc_en   = "Four free skills for local businesses and AI answers, with no account and no key: source counts for a trade in a place from a public citation index, a seven-point site check, buyer questions and page drafts."
+group     = "local"
+engines   = ["google", "chatgpt"]
+format    = "skill"
+lang      = "en"
+checked   = 2026-12-14
+agents    = ["claude-code", "codex", "cursor"]
+name      = "Rank By AI skills"
