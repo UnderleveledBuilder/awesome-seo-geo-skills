@@ -1044,6 +1044,7 @@ npx skills add mmmmingos/where-to-submit-your-startup
 - **[citeready-cli](https://github.com/zColdWater/citeready-cli)** · ★ 0<br>零依赖的 AI 搜索体检命令行和 GitHub Action：查 10 家中外 AI 爬虫、Schema.org 实体和 /llms.txt，只读免注册<br><sub>针对：百度 · ChatGPT · Perplexity · Claude · 豆包</sub><br><sub>更新于 2026-12-16 · 🔌 MCP · 英文 · MIT</sub><br><sub>💡 命令行和 Action 免费开源；作者另有收费的网页版 Pro</sub>
 
 - **[Mydentify AI Crawler Access Checker](https://github.com/mitdralla/mydentify-ai-crawler-access-checker)** · ★ 0<br>零依赖的 Node.js 命令行：查网页对 OpenAI 和 Anthropic 六个爬虫的 robots.txt 规则、页面指令和实际响应<br><sub>针对：ChatGPT · Claude</sub><br><sub>更新于 2026-08-12 · 🔌 MCP · 英文 · MIT</sub>
+- **[SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp)** - Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) that checks `robots.txt` across 16 AI crawlers, `llms.txt`, XML sitemaps, and SSR meta/JSON-LD/HTML structure locally with zero API key.
 
 
 <details><summary>安装命令</summary>
