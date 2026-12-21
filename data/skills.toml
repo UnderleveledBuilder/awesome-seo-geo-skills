@@ -2918,3 +2918,17 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "yy3350008-lgtm/shopify-price-ai-seo-mcp"
+name = "Shopify Price & AI SEO MCP"
+desc = "零依赖 Python MCP 与命令行：查网页 JSON-LD、AI 爬虫 robots.txt、llms.txt 并监控 Shopify 价格库存"
+desc_en = "Zero-dependency Python MCP server and CLI that audits JSON-LD schema, AI crawler robots.txt permissions, and /llms.txt for GEO readiness, plus tracks Shopify catalog price and stock drift."
+group = "mcp"
+engines = ["chatgpt", "claude", "perplexity"]
+format = "mcp"
+lang = "en"
+agents = ["cursor"]
+note = "命令行和 MCP 免费开源，自带免 Key 的 --demo 离线模式；实时云端抓取需配 Apify Token（含免费额度，超出按次计费）"
+note_en = "Free and open-source CLI and MCP with an offline --demo mode (no key needed); live cloud runs use an Apify API token (free monthly starter credits, then billed per run)."
+checked = 2026-12-17
