@@ -2918,3 +2918,18 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "seonix-ai/mcp"
+name = "Seonix"
+desc = "把 agent 接到 Seonix 的 SEO 项目：站点审计和修复计划、Search Console 与 GA4 数据、关键词、内容计划、文章评分和发布"
+desc_en = "Connects an agent to a Seonix SEO project: site audit and fix plan, Search Console and GA4 data, keywords, content plan, article scoring and publishing. Three skills on one hosted MCP server."
+group = "pipeline"
+engines = ["google", "chatgpt", "gemini"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor"]
+install = "claude plugin install seonix --marketplace seonix-ai/mcp"
+note = "接 Seonix 自家托管的 MCP，要用 Seonix 账号登录；免费版可用，部分工具要付费套餐"
+note_en = "Runs on Seonix's own hosted MCP server with a Seonix sign-in. Works on the free plan; some tools need a paid plan."
+checked = 2026-12-22
