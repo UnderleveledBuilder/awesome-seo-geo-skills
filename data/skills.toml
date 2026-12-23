@@ -2918,3 +2918,14 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "DONJELESEIN/mentionplot-aeo-skills"
+desc = "只读 AEO/GEO 技能与免费托管 MCP：发现买家提示词、核验 Top-10 SERP、生成带 JSON-LD 的可引用简报与周计划"
+desc_en = "MIT agent skill paired with the free read-only MentionPlot Streamable HTTP MCP (6 tools): buyer prompt discovery, Top-10 SERP verification, competitor matrices, glossary graphs, and citation-ready JSON-LD briefs."
+group = "geo"
+engines = ["chatgpt", "perplexity", "claude", "gemini"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex"]
+checked = 2026-12-23
