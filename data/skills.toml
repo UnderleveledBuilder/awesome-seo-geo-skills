@@ -2918,3 +2918,13 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "DONJELESEIN/llms-txt-geo-auditor"
+desc = "零依赖 Node.js 22+ CLI：内置 AI 爬虫注册表，只读审计 robots.txt、/llms.txt 与 JSON-LD 的 GEO 就绪度"
+desc_en = "Zero-dependency MIT Node.js 22+ CLI with a 2026 AI crawler registry to audit robots.txt directives, /llms.txt structure, and Schema.org JSON-LD GEO readiness."
+group = "mcp"
+engines = ["chatgpt", "perplexity", "claude", "gemini", "google"]
+format = "mcp"
+lang = "en"
+checked = 2026-12-23
