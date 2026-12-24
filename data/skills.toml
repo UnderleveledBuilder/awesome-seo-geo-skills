@@ -2918,3 +2918,24 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "usenotra/shortlist"
+desc = "查 AI 回答提到、引用和推荐谁：分析输给竞品的原因、引用来源和爬虫访问，按证据排修复顺序；可接 Notra 数据，也能手动采样"
+desc_en = "Audits how AI answers mention, cite and recommend a brand: loss reasons, cited sources, crawler access and a fix list ranked by evidence. Reads Notra data over MCP or CLI when connected, or samples answers manually."
+group = "geo"
+engines = ["chatgpt", "ai-overviews", "gemini", "claude"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor", "opencode"]
+checked = 2026-12-24
+
+[[skills]]
+repo = "usenotra/notra-mcp"
+desc = "Notra 官方 MCP：查品牌在 AI 回答里的提及、引用、竞品占比和 AI 爬虫流量，也能写内容；需要 Notra 账号"
+desc_en = "Official Notra MCP server: brand mentions, citations and competitor share in AI answers, AI crawler traffic, content briefs and drafts. Needs a Notra account."
+group = "mcp"
+engines = ["chatgpt", "claude", "gemini"]
+format = "mcp"
+lang = "en"
+checked = 2026-12-24
