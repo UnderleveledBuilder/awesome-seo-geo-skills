@@ -2918,3 +2918,13 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "xiaomo945/useaitools-llms-txt-geo"
+desc = "开源 /llms.txt 与 GEO 结构化元数据生成工具：自动构建干净的 Markdown 站点摘要、Soft-404 检测与 AI 爬虫就绪检查"
+desc_en = "Open-source /llms.txt and GEO metadata generator building structured Markdown site summaries with Soft-404 checks and AI crawler readiness validation."
+group = "geo"
+engines = ["chatgpt", "perplexity", "claude"]
+format = "mcp"
+lang = "en"
+checked = 2026-12-24
