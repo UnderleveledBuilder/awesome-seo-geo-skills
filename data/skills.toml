@@ -2918,3 +2918,17 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "smart-sites/grades-reviews-mcp"
+desc = "Grades.com 评价管理：汇总 Google 等网站的评价，找待回复评价、起草回复、出报告、发评价邀请，看 AI 助手怎么介绍商家"
+desc_en = "Review management skill for the Grades.com Reviews MCP server: reviews from Google and other review sites in one place, which ones still need a reply, reply drafts, review reports, review requests, and what AI assistants say about a business."
+group = "local"
+engines = ["google"]
+format = "skill"
+lang = "en"
+agents = ["claude-code"]
+name = "Grades.com review management"
+note = "需要 Grades.com 账号（付费方案，可免费试用 14 天）"
+note_en = "Needs a Grades.com account (paid plans, 14-day free trial)."
+checked = 2026-12-26
