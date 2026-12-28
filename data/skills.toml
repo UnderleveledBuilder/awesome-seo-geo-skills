@@ -2918,3 +2918,16 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "aliarifsoydas/gsc-pap-claude-plugin"
+desc = "6 个 skill，读你自己的 Search Console、GA4 和 Bing 数据：周报、见效快的词、流量下滑诊断、收录审计、AI 搜索点击、自然流量转化"
+desc_en = "6 skills on your own Search Console, GA4 and Bing data: weekly report, quick wins, traffic drop diagnosis, indexing audit, AI Overviews clicks and ChatGPT visits, and organic conversions. Uses a free hosted MCP server."
+group = "research"
+engines = ["google", "bing", "ai-overviews", "chatgpt"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor", "gemini-cli"]
+note = "数据来自作者托管的 GSC PAP MCP 服务，要用 Google 账号登录（只读，免费）"
+note_en = "Data comes through the author's hosted GSC PAP MCP server; needs a Google sign-in (read-only, free)."
+checked = 2026-12-26
