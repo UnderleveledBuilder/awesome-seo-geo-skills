@@ -2918,3 +2918,13 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "R7lab/geo-radar"
+desc = "纯 Python 零浏览器 GEO/AEO、/llms.txt、10 爬虫与 PQC TLS 审计 CLI/Action/MCP"
+desc_en = "GEO/AEO AI search readiness, /llms.txt, 10-bot AI crawler matrix, Schema.org JSON-LD, and Post-Quantum TLS auditor — pure Python CLI, GitHub Action, and zero-key MCP server."
+group = "mcp"
+engines = ["chatgpt", "claude", "gemini", "perplexity", "ai-overviews"]
+format = "mcp"
+lang = "en"
+checked = 2026-12-28
