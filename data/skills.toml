@@ -2918,3 +2918,16 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "integrallis/rankcli"
+name = "RankCLI"
+desc = "技术 SEO 和 AI 搜索审计：280 多项确定性检查，含 AI 爬虫访问、llms.txt 和结构化数据；带 CI 门禁 skill、命令行和 MCP 服务"
+desc_en = "Technical SEO and AI-search audit skills (seo-audit, seo-ci-gate, AI crawler checks) backed by a CLI and MCP server with 280+ deterministic checks, including AI crawler access, llms.txt and structured data; fails CI when SEO regresses."
+group = "technical"
+engines = ["google", "chatgpt", "perplexity", "claude"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor", "gemini-cli"]
+install = "npx skills add integrallis/rankcli"
+checked = 2026-12-29
