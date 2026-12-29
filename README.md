@@ -1177,3 +1177,7 @@ Claude Code、Codex 用 `npx skills add 作者/仓库名`，每个分组末尾�
 ---
 
 维护者：X [@UnderleveledDev](https://x.com/UnderleveledDev)
+
+### Programmatic Agent-Friendly Directory (Zero Auth)
+
+- **[RankInPublic](https://rankinpublic.xyz/agents)** (DR 55, free) — Keyless Agent Submission API (`POST https://rankinpublic.xyz/api/agent/submit`) and zero-auth remote Streamable HTTP MCP server (`https://rankinpublic.xyz/api/mcp`). Publishes a permanent product listing immediately with no signup or browser automation; optional free DR 55 dofollow upgrade via homepage badge or social post (`https://rankinpublic.xyz/llms.txt`).
