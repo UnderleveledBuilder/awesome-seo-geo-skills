@@ -2918,3 +2918,16 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "mentionsapi/ai-search-skills"
+desc = "14 个 AI 搜索 skill：先在本地免费查站点、引用和隐藏文字，再用 MentionsAPI 额度查 ChatGPT、Gemini 等是否提到和引用你"
+desc_en = "14 agent skills for AI search: citation gap briefs, docs audits for AI agents, hidden-text scans and client reports. Most do a free local step first; live checks of ChatGPT, Gemini, Perplexity and Google AI answers use MentionsAPI credits."
+group = "geo"
+engines = ["chatgpt", "gemini", "perplexity", "claude", "ai-overviews"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor"]
+checked = 2026-12-25
+note = "实时查询需要 MentionsAPI 账号；新账号有 300 免费额度，用完需付费"
+note_en = "Live checks need a MentionsAPI account: 300 free credits, then paid."
