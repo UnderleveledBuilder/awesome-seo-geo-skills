@@ -2918,3 +2918,14 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "spideydata/spideydata-skills"
+desc = "SEO、SERP 与竞品研究技能集合：覆盖关键词研究、外链分析、技术 SEO 审计、内容缺口与页面抓取工作流"
+desc_en = "SEO, SERP, and competitor research agent skills covering keyword research, backlink analysis, technical SEO audits, content gap detection, and web data workflows."
+group = "pipeline"
+engines = ["google", "bing", "general"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor", "openclaw"]
+checked = 2026-12-29
