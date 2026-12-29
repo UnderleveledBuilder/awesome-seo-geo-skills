@@ -2918,3 +2918,13 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "verpeak/ai-search-json-ld-templates"
+desc = "MIT 开源 AI 搜索模板与 SKILL.md：含 JSON-LD、11 个爬虫 robots.txt、/llms.txt 与 /pricing.md"
+desc_en = "MIT starter templates and SKILL.md for AI search readiness: SaaS and Shopify JSON-LD @graph schemas, RFC 9309 robots.txt rules for 11 AI crawlers, /llms.txt, and /pricing.md templates with a four-step HTTP audit workflow."
+group = "geo"
+engines = ["chatgpt", "perplexity", "claude", "google"]
+format = "skill"
+lang = "en"
+checked = 2026-12-25
