@@ -2918,3 +2918,17 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "scrapingrabbit/scrapingrabbit-mcp"
+desc = "网页数据 MCP：Google 搜索结果、联想词、Trends、Maps 商家与评论，域名年龄与权重、网站流量、相似站点，Amazon/Walmart 商品"
+desc_en = "Web data MCP server with 153 tools: Google organic results, autocomplete, Trends and Maps businesses and reviews, plus domain age, domain authority, website traffic, similar sites, and Amazon, Walmart and app store data. Needs a ScrapingRabbit API key."
+group = "mcp"
+engines = ["google", "marketplaces", "app-stores"]
+format = "mcp"
+lang = "en"
+agents = ["claude-code", "cursor", "gemini-cli"]
+install = "npx -y scrapingrabbit-mcp"
+note = "需要 ScrapingRabbit API Key，新账户送 1,000 credits，之后付费"
+note_en = "Needs a ScrapingRabbit API key; new accounts get 1,000 free credits, then paid."
+checked = 2026-12-18
