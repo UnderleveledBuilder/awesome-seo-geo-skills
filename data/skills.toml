@@ -893,6 +893,17 @@ lang = "multi"
 checked = 2026-10-19
 
 [[skills]]
+repo = "geoxuexi/ruanwen"
+desc = "中文品牌稿写作与质检：写成能过媒体审稿、能被豆包、DeepSeek、元宝等引用、不踩广告法的稿件，附质检脚本"
+desc_en = "Chinese brand-article writing and QA: drafts that pass media review, get cited by Doubao, DeepSeek, Yuanbao, Kimi and Qwen, and avoid terms banned by China's Advertising Law, with a bundled checker script."
+group = "cn-ai"
+engines = ["doubao", "deepseek", "yuanbao", "kimi", "qwen"]
+format = "skill"
+lang = "zh"
+checked = 2026-12-18
+agents = ["claude-code", "codex"]
+
+[[skills]]
 repo = "MasashiToda1/GEOVisibilityTool"
 desc = "测品牌在 AI 搜索里的可见度：生成 30 个测试问题，到 Kimi、豆包、DeepSeek、文心等网页端真问，算可见度分，出报告和投放建议"
 desc_en = "Measures a brand's visibility in AI search: generates 30 test questions, asks real LLM web apps such as Kimi, Doubao, DeepSeek and ERNIE, computes a visibility score and writes a report with channel recommendations."
