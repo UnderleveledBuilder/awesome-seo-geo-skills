@@ -912,6 +912,20 @@ format = "skill"
 lang = "zh"
 checked = 2026-10-19
 
+[[skills]]
+repo = "askpull/askpull-plugin"
+desc = "AskPull 的 4 个 skill：到豆包、DeepSeek、元宝、ChatGPT 等平台真问，看回答、引用来源和检索词，算品牌提及率，和竞品对比"
+desc_en = "Four AskPull skills: ask Doubao, DeepSeek, Yuanbao, ChatGPT and other AI platforms for real answers, read their sources and search queries, and work out brand mention rates against competitors."
+group = "cn-ai"
+engines = ["doubao", "deepseek", "yuanbao", "qwen", "chatgpt", "gemini", "perplexity", "ai-overviews"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor"]
+checked = 2026-12-29
+install = "claude plugin marketplace add askpull/askpull-plugin && claude plugin install askpull@askpull"
+note = "要 AskPull 账号，采集回答按条付费，提交前先报价；报价和统计免费"
+note_en = "Needs an AskPull account. Collected answers are paid per answer and quoted first; quotes and reports are free."
+
 # ───────── 关键词、竞品和排名数据 ─────────
 
 [[skills]]
