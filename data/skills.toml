@@ -2918,3 +2918,14 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "ZYAILLC/geo-lint"
+desc = "零依赖 GEO/AEO 体检 CLI 与 GitHub Action：查 11 家中外 AI 爬虫、/llms.txt、无 JS HTML 与 JSON-LD"
+desc_en = "Zero-dependency CLI and GitHub Action to audit 11 global and China AI crawlers (robots.txt), /llms.txt, no-JS HTML readability, canonical/hreflang, JSON-LD, and XML sitemaps."
+group = "mcp"
+engines = ["google", "chatgpt", "perplexity", "gemini", "claude", "baidu", "doubao"]
+format = "mcp"
+lang = "multi"
+install = "npx github:ZYAILLC/geo-lint https://example.com"
+checked = 2026-12-31
