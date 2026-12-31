@@ -2918,3 +2918,13 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "tlonaiagent-maker/geo-seo-audit"
+desc = "纯 HTTP 的 GEO 审计 MCP 和命令行：查 AI 爬虫规则、JSON-LD、站点地图和 llms.txt"
+desc_en = "Plain-HTTP GEO and SEO audit MCP server and CLI (MIT): checks AI crawler rules in robots.txt, JSON-LD, XML sitemap and llms.txt compliance, and generates llms.txt. No headless browser, no API key for single-URL audits."
+group = "mcp"
+engines = ["chatgpt", "claude", "perplexity", "gemini"]
+format = "mcp"
+lang = "en"
+checked = 2026-12-31
