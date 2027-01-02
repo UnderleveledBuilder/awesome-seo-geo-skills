@@ -2918,3 +2918,13 @@ format = "skill"
 lang = "en"
 agents = ["claude-code"]
 checked = 2026-11-23
+
+[[skills]]
+repo = "WooodHead/ai-search-visibility-and-llms-txt-audit-cli"
+desc = "零依赖 Python 3 命令行工具：查 10 家 AI 爬虫规则、/llms.txt、站点地图与 JSON-LD，支持生成 llms.txt"
+desc_en = "Zero-dependency Python 3 CLIs to audit 10 AI crawler robots.txt rules, /llms.txt structure, XML sitemaps, and homepage JSON-LD, with CI --min-score exit codes and an llms.txt generator from sitemaps or URL lists."
+group = "mcp"
+engines = ["chatgpt", "claude", "perplexity", "gemini"]
+format = "mcp"
+lang = "en"
+checked = 2027-01-02
